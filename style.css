@@ -581,3 +581,10 @@ details.field[open] > ul {
   border-top: 0;
   background: var(--surface);
 }
+
+/* Match the disclosure icon and hover state to the portfolio's teal accent. */
+details.field > summary::before {
+  border-color: var(--teal);
+  color: var(--teal-bright);
+}
+details.field > summary:hover { border-color: var(--teal-bright); }
