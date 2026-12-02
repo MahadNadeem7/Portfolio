@@ -535,3 +535,49 @@ footer {
   border-top: 0;
   background: var(--surface);
 }
+
+/* ---------- Polished technical details disclosure ---------- */
+details.field > summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding: 12px 16px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-raised);
+  color: var(--text);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+details.field > summary::-webkit-details-marker { display: none; }
+details.field > summary::before {
+  content: "+";
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--copper);
+  color: var(--copper-bright);
+  font-size: 16px;
+  line-height: 1;
+}
+details.field > summary::after {
+  content: "VIEW DETAILS";
+  margin-left: auto;
+  color: var(--teal-bright);
+  font: 500 10px var(--font-mono);
+  letter-spacing: 0.06em;
+}
+details.field[open] > summary::before { content: "−"; }
+details.field[open] > summary::after { content: "HIDE DETAILS"; }
+details.field > summary:hover {
+  border-color: var(--copper-bright);
+  background: #222a34;
+}
+details.field[open] > summary { margin-bottom: 0; }
+details.field[open] > ul {
+  margin: 0;
+  padding: 16px 20px 16px 38px;
+  border: 1px solid var(--border);
+  border-top: 0;
+  background: var(--surface);
+}
