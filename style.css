@@ -588,3 +588,9 @@ details.field > summary::before {
   color: var(--teal-bright);
 }
 details.field > summary:hover { border-color: var(--teal-bright); }
+
+/* Keep the open-state control clean; the minus icon shows it can be closed. */
+details.field[open] > summary::after {
+  display: none;
+  content: none;
+}
