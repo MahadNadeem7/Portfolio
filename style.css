@@ -613,3 +613,28 @@ details.field[open] > summary::after {
 .pinout-group h3 {
   font-size: 13px;
 }
+/* Make the contact actions clear and easy to spot. */
+.hero-links a[href="#contact"],
+.contact-links a[href^="https://mail.google.com/"] {
+  background: var(--copper);
+  border-color: var(--copper);
+  color: #171310;
+  font-weight: 600;
+}
+.hero-links a[href="#contact"]:hover,
+.contact-links a[href^="https://mail.google.com/"]:hover {
+  background: var(--copper-bright);
+  border-color: var(--copper-bright);
+  color: #171310;
+  text-decoration: none;
+}
+.contact-links a[href^="https://www.linkedin.com/"] {
+  background: transparent;
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+.contact-links a[href^="https://www.linkedin.com/"]:hover {
+  border-color: var(--copper);
+  color: var(--copper-bright);
+  text-decoration: none;
+}
