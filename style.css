@@ -638,3 +638,23 @@ details.field[open] > summary::after {
   color: var(--copper-bright);
   text-decoration: none;
 }
+/* Keep the sticky navigation clear on phone-sized screens. */
+@media (max-width: 640px) {
+  .topbar-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px var(--edge);
+  }
+  .topbar-nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .topbar-nav a { font-size: 12px; }
+  section[id] { scroll-margin-top: 88px; }
+}
+@media (max-width: 400px) {
+  .topbar-nav { gap: 8px; }
+  .topbar-nav a { font-size: 11px; }
+}
