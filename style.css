@@ -594,3 +594,9 @@ details.field[open] > summary::after {
   display: none;
   content: none;
 }
+
+
+/* Align section numbers with their headings. */
+.section-head {
+  align-items: center;
+}
