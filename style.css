@@ -600,3 +600,16 @@ details.field[open] > summary::after {
 .section-head {
   align-items: center;
 }
+/* Improve secondary text contrast and small-label legibility. */
+:root {
+  --text-dim: #a1aab6;
+  --text-faint: #8792a2;
+}
+.section-head .tag,
+.pinout-group h3,
+.project-sys {
+  font-size: 12px;
+}
+.pinout-group h3 {
+  font-size: 13px;
+}
