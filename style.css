@@ -658,3 +658,14 @@ details.field[open] > summary::after {
   .topbar-nav { gap: 8px; }
   .topbar-nav a { font-size: 11px; }
 }
+
+
+/* Give the square project photos a larger, balanced frame. */
+.project-media {
+  width: min(100%, 640px);
+  aspect-ratio: 1 / 1;
+  margin-inline: auto;
+}
+.project-media img {
+  object-fit: cover;
+}
